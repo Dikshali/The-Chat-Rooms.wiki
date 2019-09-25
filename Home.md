@@ -6,4 +6,4 @@ Its an Android chat application where logged in user can create a group or join 
 * Storage/Database: FireBase
 * API: Google service such as Google Direction, Google Maps, Geocoding API
 
-Wireframe link: [The Chat Room App](https://xd.adobe.com/spec/6d6bdcb8-7eec-412a-4a8b-bb3f19662cce-1b5a/)
+Wireframe link: [The Chat Room Wireframe](https://xd.adobe.com/spec/6d6bdcb8-7eec-412a-4a8b-bb3f19662cce-1b5a/)
